@@ -1,0 +1,6 @@
+{
+  "name": "Glamour Physics",
+  "description": "Interactive real-time physics fashion posing sandbox and runway runway-walking mini-game featuring stylish couture models, swinging fabric chains, and a pro photography studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
